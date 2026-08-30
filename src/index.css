@@ -23,9 +23,6 @@
   --gutter-64: 4rem;
   --gutter-80: 5rem;
   --gutter-96: 6rem;
-
-  /* gradient */
-  --clr-dark-15: hsla(240, 28%, 7%, 0.15);
 }
 
 *,
@@ -67,8 +64,7 @@ button {
 body {
   font-family:
     var(--ff-primary),
-    -apple-system,
-    "Ubuntu";
+    -apple-system;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-style: normal;

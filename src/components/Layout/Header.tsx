@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 
 import Wrapper from "../../UI/Wrapper";
-import MainNav from "../MainNav";
+import MainNav from "./MainNav";
 
 import logo from "../../assets/logo.svg";
 import hamburger from "../../assets/icon-hamburger.svg";

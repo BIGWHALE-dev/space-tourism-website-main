@@ -25,11 +25,9 @@ function CrewDetails({ crewData }: { crewData: CrewDashboard[] }) {
         </div>
       </Wrapper>
 
-      {/* <div className={styles.img_container}> */}
       <Wrapper className={styles.imageWrapper}>
         <img src={tabContent?.images.png} alt={`${tabContent?.name} img`} />
       </Wrapper>
-      {/* </div> */}
     </Wrapper>
   );
 }

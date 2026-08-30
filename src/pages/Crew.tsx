@@ -2,7 +2,7 @@ import CrewDetails from "../components/Crews/CrewDetails";
 import Sections from "../UI/Sections";
 import Wrapper from "../UI/Wrapper";
 
-import styles from "./Destination.module.css";
+import styles from "./Pages.module.css";
 
 export type CrewDashboard = {
   name: string;
@@ -16,8 +16,9 @@ function Crew({ crews }: { crews: CrewDashboard[] }) {
     <Sections className={styles["main-section"]}>
       <Wrapper className={styles.sect__wrapper}>
         <h2 className={styles.heading}>
-          <span>02</span>MEET YOUR CREW
+          <span>02</span>Meet Your Crew
         </h2>
+
         <CrewDetails crewData={crews} />
       </Wrapper>
     </Sections>

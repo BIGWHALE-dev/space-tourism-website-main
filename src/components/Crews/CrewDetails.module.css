@@ -34,7 +34,6 @@
   }
 
   .bio {
-    /* min-height: calc(10rem + 2px); */
     line-height: 180%;
     font-family: var(--ff-tertiary);
     font-size: var(--space-15);
@@ -59,7 +58,6 @@
 
 .imageWrapper {
   flex: 1;
-  /* width: 100%; */
   position: relative;
   justify-content: center;
   align-items: center;
@@ -68,7 +66,7 @@
     object-fit: contain;
     object-position: bottom;
     height: 21.25rem;
-    width: 271.24px;
+    width: 17rem;
   }
 
   &::after {
@@ -88,10 +86,6 @@
 /* ------------------------------------ */
 
 @media (min-width: 48rem) {
-  /* .explanation__cnt {
-    max-width: 32rem;
-  } */
-
   .texts {
     .role {
       font-size: var(--gutter-24);

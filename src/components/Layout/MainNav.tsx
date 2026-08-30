@@ -1,8 +1,8 @@
 import { Dispatch, SetStateAction } from "react";
 import { NavLink } from "react-router-dom";
 
+import close from "../../assets/icon-close.svg";
 import styles from "./MainNav.module.css";
-import close from "../assets/icon-close.svg";
 
 type navProps = {
   setIsOpen: Dispatch<SetStateAction<boolean>>;

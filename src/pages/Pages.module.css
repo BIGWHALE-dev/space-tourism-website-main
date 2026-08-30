@@ -16,6 +16,7 @@
 .heading {
   letter-spacing: 15%;
   font-size: var(--gutter-16);
+  text-transform: uppercase;
 
   span {
     opacity: 0.25;

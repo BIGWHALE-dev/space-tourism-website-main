@@ -7,7 +7,6 @@ import Destination, { DestinationType } from "./pages/Destination";
 import Crew, { CrewDashboard } from "./pages/Crew";
 import Technology, { TechsDashboard } from "./pages/Technology";
 
-import "./App.css";
 import Loading from "./components/Loading";
 
 type DashBoard = {
