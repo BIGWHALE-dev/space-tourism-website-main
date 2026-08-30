@@ -1,0 +1,27 @@
+.main__section {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: var(--padd, var(--gutter-24));
+  gap: var(--gap, 0);
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .main__section {
+    padding: var(--padd, var(--gutter-40));
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .main__section {
+    padding: var(--padd, var(--gutter-48) 0);
+  }
+}

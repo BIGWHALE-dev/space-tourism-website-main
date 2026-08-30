@@ -1,0 +1,60 @@
+.main-section {
+  align-items: center;
+}
+
+.sect__wrapper {
+  width: 100%;
+  max-width: 69.5rem;
+  --gap: var(--gutter-24);
+  flex: 1;
+}
+
+.tech__wrapper {
+  max-width: 79.5rem;
+}
+
+.heading {
+  letter-spacing: 15%;
+  font-size: var(--gutter-16);
+
+  span {
+    opacity: 0.25;
+    font-weight: 700;
+    margin-right: var(--gutter-24);
+  }
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .heading {
+    font-size: calc(var(--gutter-18) + 2px);
+    text-align: left;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .main-section,
+  .tech_section {
+    text-align: left;
+  }
+
+  .tech_section {
+    align-items: flex-end;
+  }
+
+  .heading {
+    font-size: var(--gutter-28);
+    letter-spacing: 4px;
+
+    span {
+      letter-spacing: 4.72px;
+    }
+  }
+}

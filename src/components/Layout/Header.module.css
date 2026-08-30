@@ -1,0 +1,74 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding-block: var(--gutter-24);
+  align-items: center;
+  font-size: var(--gutter-16);
+}
+
+.logo_cnt {
+  --direction: row;
+  min-width: 10rem;
+  padding-left: var(--gutter-24);
+  margin-right: -2rem;
+}
+
+.logo {
+  width: var(--gutter-40);
+}
+
+.logo_cnt hr {
+  flex: 1;
+  height: 1px;
+  border: 1px solid hsla(var(--clr-white), 0.25);
+  position: relative;
+  z-index: 200;
+  display: none;
+}
+
+.hamburger {
+  padding-right: var(--gutter-24);
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .header {
+    padding: 0;
+  }
+
+  .logo_cnt {
+    padding-left: var(--gutter-40);
+    --gap: var(--gutter-64);
+    align-items: center;
+  }
+
+  .logo {
+    width: var(--gutter-48);
+  }
+
+  .hamburger {
+    display: none;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .header {
+    padding-top: var(--gutter-40);
+  }
+
+  .logo_cnt {
+    flex: 1;
+    padding-left: var(--gutter-64);
+  }
+
+  .logo_cnt hr {
+    display: block;
+  }
+}

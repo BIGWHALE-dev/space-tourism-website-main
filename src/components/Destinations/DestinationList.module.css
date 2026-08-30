@@ -1,0 +1,41 @@
+.item {
+  height: var(--gutter-32);
+  list-style: none;
+
+  a {
+    height: 100%;
+    display: inline-block;
+    font-size: var(--space-14);
+    color: hsl(var(--clr-accent));
+    border-bottom: 3px solid hsla(var(--clr-white), 0);
+    transition: border 0.4s ease;
+  }
+
+  a:hover {
+    border-bottom: 3px solid hsla(var(--clr-white), 0.5);
+    color: hsl(var(--clr-white));
+  }
+}
+
+a.active {
+  border-bottom: 3px solid hsl(var(--clr-white));
+  color: hsl(var(--clr-white));
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .item a {
+    font-size: var(--gutter-16);
+    letter-spacing: 2px;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+}

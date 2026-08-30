@@ -1,0 +1,7 @@
+.content {
+  display: flex;
+  --direction: column;
+  --gap: 0;
+  flex-direction: var(--direction);
+  gap: var(--gap);
+}

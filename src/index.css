@@ -1,0 +1,84 @@
+:root {
+  /* color */
+  --clr-dark: 230, 35%, 7%;
+  --clr-accent: 231, 77%, 90%;
+  --clr-white: 0, 0%, 100%;
+  --clr-accent-2: 0, 0%, 59%;
+
+  --ff-primary: "Barlow Condensed", sans-serif;
+  --ff-secondary: "Bellefair", serif;
+  --ff-tertiary: "Barlow", sans-serif;
+
+  --space-12: 0.75rem;
+  --space-14: 0.875rem;
+  --space-15: 0.9375rem;
+  --gutter-16: 1rem;
+  --gutter-18: 1.125rem;
+  --gutter-24: 1.5rem;
+  --gutter-28: 1.75rem;
+  --gutter-32: 2rem;
+  --gutter-40: 2.5rem;
+  --gutter-48: 3rem;
+  --gutter-56: 3.5rem;
+  --gutter-64: 4rem;
+  --gutter-80: 5rem;
+  --gutter-96: 6rem;
+
+  /* gradient */
+  --clr-dark-15: hsla(240, 28%, 7%, 0.15);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 400;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+body {
+  font-family:
+    var(--ff-primary),
+    -apple-system,
+    "Ubuntu";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation-duration: 1ms;
+    animation-iteration-count: 1;
+    transition-duration: 1ms;
+    scroll-behavior: none;
+  }
+}

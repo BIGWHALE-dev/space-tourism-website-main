@@ -1,0 +1,14 @@
+.main-section {
+  --gap: var(--gutter-24);
+}
+
+.heading {
+  letter-spacing: 15%;
+  font-size: var(--gutter-16);
+
+  span {
+    opacity: 0.25;
+    font-weight: 700;
+    margin-right: var(--gutter-24);
+  }
+}

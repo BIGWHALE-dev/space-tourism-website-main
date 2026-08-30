@@ -1,0 +1,115 @@
+.nav {
+  width: 67.5%;
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-48);
+  padding-inline: var(--gutter-32) 0;
+  background: hsla(var(--clr-dark), 0.15);
+  backdrop-filter: blur(25px);
+  transform: translateX(100%);
+  transition: transform 0.3s ease-out;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gutter-32);
+  list-style: none;
+}
+
+.close_menu__btn {
+  justify-items: right;
+  margin-block: var(--gutter-32);
+  padding-inline: 0 var(--gutter-24);
+}
+
+.item {
+  text-transform: uppercase;
+  span {
+    font-family: var(--ff-primary);
+    font-weight: 700;
+    margin-right: var(--space-12);
+    letter-spacing: 2.7px;
+  }
+
+  a {
+    display: inline-block;
+    width: 100%;
+    color: hsl(var(--clr-white));
+    letter-spacing: 2px;
+  }
+
+  a:hover {
+    border-right: 3px solid hsla(var(--clr-white), 0.5);
+  }
+
+  .active,
+  a:active {
+    border-right: 3px solid hsl(var(--clr-white));
+  }
+}
+
+.open {
+  transform: translateX(0%);
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .nav {
+    width: unset;
+    position: static;
+    flex-direction: row;
+    justify-content: right;
+    flex: 1;
+    padding-inline: var(--gutter-40);
+    background: hsla(var(--clr-white), 0.05);
+    backdrop-filter: blur(40px);
+    transform: translateX(0%);
+  }
+
+  .items {
+    flex-direction: row;
+    gap: var(--gutter-48);
+  }
+
+  .item {
+    height: var(--gutter-96);
+
+    a {
+      align-content: center;
+      border-bottom: 3px solid transparent;
+      height: 100%;
+    }
+
+    a:hover {
+      border: none;
+      border-bottom: 3px solid hsla(var(--clr-white), 0.5);
+    }
+
+    .active,
+    a:active {
+      border: none;
+      border-bottom: 3px solid hsl(var(--clr-white));
+    }
+  }
+
+  .close_menu__btn {
+    display: none;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .nav {
+    padding-inline: var(--gutter-64);
+  }
+}

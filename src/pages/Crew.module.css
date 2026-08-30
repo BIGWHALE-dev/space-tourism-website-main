@@ -1,0 +1,21 @@
+.main-section {
+  align-items: center;
+}
+
+.sect__wrapper {
+  width: 100%;
+  max-width: 69.5rem;
+  --gap: var(--gutter-24);
+  flex: 1;
+}
+
+.heading {
+  letter-spacing: 15%;
+  font-size: var(--gutter-16);
+
+  span {
+    opacity: 0.25;
+    font-weight: 700;
+    margin-right: var(--gutter-24);
+  }
+}

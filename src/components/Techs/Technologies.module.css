@@ -1,0 +1,161 @@
+.tab_cnt {
+  --gap: var(--gutter-32);
+  height: 100%;
+}
+
+.tech_img {
+  margin-inline: calc((100% - 100dvw) / 2);
+  padding-top: var(--gutter-64);
+  flex: 1;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.text {
+  align-items: center;
+  --gap: var(--gutter-40);
+}
+
+.pagination {
+  --direction: row;
+  justify-content: center;
+  --gap: var(--gutter-16);
+  max-width: 514px;
+
+  button {
+    width: var(--gutter-40);
+    height: var(--gutter-40);
+    border-radius: 50%;
+    border: 1px solid hsla(var(--clr-accent-2), 0.5);
+    background-color: hsl(var(--clr-dark));
+    color: hsl(var(--clr-white));
+    font-family: var(--ff-secondary);
+    font-size: var(--gutter-18);
+  }
+
+  .activeTab {
+    background-color: hsl(var(--clr-white));
+    color: hsl(var(--clr-dark));
+  }
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  max-width: calc(32rem + 2px);
+  gap: var(--gutter-16);
+}
+
+.tech_name {
+  text-transform: uppercase;
+  --gap: var(--gutter-16);
+  font-family: var(--ff-secondary);
+
+  p {
+    font-size: var(--gutter-18);
+    color: hsla(var(--clr-white), 0.5);
+  }
+
+  h3 {
+    font-size: var(--gutter-24);
+  }
+}
+
+.about_tech {
+  color: hsl(var(--clr-accent));
+  font-family: var(--ff-tertiary);
+  font-size: var(--space-15);
+  line-height: 180%;
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .pagination {
+    max-width: 32rem;
+
+    button {
+      width: 3.5rem;
+      height: 3.5rem;
+      font-size: var(--gutter-24);
+    }
+  }
+
+  .description {
+    max-width: 32rem;
+  }
+
+  .tech_name {
+    p {
+      font-size: var(--gutter-24);
+    }
+
+    h3 {
+      font-size: var(--gutter-40);
+    }
+  }
+
+  .about_tech {
+    font-size: var(--gutter-16);
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .tab_cnt {
+    --direction: row-reverse;
+  }
+
+  .tech_img {
+    height: 100%;
+    margin-inline: 0;
+    padding-top: 0;
+    align-content: center;
+
+    img {
+      height: 37.5rem;
+      object-position: top;
+    }
+  }
+
+  .text {
+    min-width: 39.75rem;
+    flex: 1;
+    --direction: row;
+    --gap: var(--gutter-64);
+  }
+
+  .pagination {
+    max-width: unset;
+    --direction: column;
+    --gap: var(--gutter-32);
+
+    button {
+      width: var(--gutter-80);
+      height: var(--gutter-80);
+    }
+  }
+
+  .tech_name {
+    p {
+      font-size: var(--gutter-32);
+    }
+
+    h3 {
+      font-size: var(--gutter-56);
+    }
+  }
+
+  .about_tech {
+    font-size: var(--gutter-18);
+  }
+}

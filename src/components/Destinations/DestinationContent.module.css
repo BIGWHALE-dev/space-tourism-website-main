@@ -1,0 +1,129 @@
+.content {
+  height: 100%;
+  --gap: var(--gutter-32);
+}
+
+.img_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+
+  img {
+    width: 150px;
+  }
+}
+
+.description hr {
+  height: 1px;
+  border: 1px solid hsla(var(--clr-white), 0.25);
+}
+
+.description,
+.stats {
+  --gap: var(--gutter-24);
+}
+
+.list {
+  display: flex;
+  justify-content: center;
+  gap: var(--gutter-32);
+  text-transform: uppercase;
+  letter-spacing: 15%;
+}
+
+.text {
+  --gap: var(--gutter-16);
+
+  figcaption {
+    font-family: var(--ff-secondary);
+    font-size: 3.5rem;
+    text-transform: uppercase;
+  }
+
+  p {
+    line-height: 180%;
+    font-family: var(--ff-tertiary);
+    font-size: var(--space-15);
+    color: hsl(var(--clr-accent));
+  }
+}
+
+.distance,
+.time_travel {
+  --gap: var(--space-12);
+  text-transform: uppercase;
+
+  p {
+    font-size: var(--space-14);
+    letter-spacing: 2px;
+    color: hsl(var(--clr-accent));
+  }
+
+  figure {
+    font-size: 1.75rem;
+    font-family: var(--ff-secondary);
+  }
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .img_container {
+    img {
+      width: 300px;
+    }
+  }
+
+  .explanation__cnt {
+    min-width: 28rem;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+  }
+
+  .description {
+    max-width: calc(32rem + 2px);
+  }
+
+  .text {
+    figcaption {
+      font-size: var(--gutter-80);
+    }
+
+    p {
+      font-size: var(--gutter-16);
+    }
+  }
+
+  .stats {
+    --direction: row;
+  }
+
+  .time_travel,
+  .distance {
+    flex: 1;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .content {
+    --direction: row;
+  }
+
+  .img_container {
+    img {
+      width: 30rem;
+    }
+  }
+
+  .list {
+    justify-content: start;
+  }
+}

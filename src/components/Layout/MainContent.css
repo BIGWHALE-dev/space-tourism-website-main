@@ -1,0 +1,78 @@
+.container {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: max-content 1fr;
+  color: hsl(var(--clr-white));
+}
+
+.home_bg {
+  background: url("../../../public/images/home/background-home-mobile.jpg")
+    no-repeat center / cover;
+}
+
+.destination_bg {
+  background: url("../../../public/images/destination/background-destination-mobile.jpg")
+    no-repeat center / cover;
+}
+
+.crew_bg {
+  background: url("../../../public/images/crew/background-crew-mobile.jpg")
+    no-repeat center / cover;
+}
+
+.technology_bg {
+  background: url("../../../public/images/technology/background-technology-mobile.jpg")
+    no-repeat center / cover;
+}
+
+/* ------------------------------------ */
+/* ---------- Tablet styles ----------- */
+/* ------------------------------------ */
+
+@media (min-width: 48rem) {
+  .home_bg {
+    background: url("../../../public/images/home/background-home-tablet.jpg")
+      no-repeat center / cover;
+  }
+
+  .destination_bg {
+    background: url("../../../public/images/destination/background-destination-tablet.jpg")
+      no-repeat center / cover;
+  }
+
+  .crew_bg {
+    background: url("../../../public/images/crew/background-crew-tablet.jpg")
+      no-repeat center / cover;
+  }
+
+  .technology_bg {
+    background: url("../../../public/images/technology/background-technology-tablet.jpg")
+      no-repeat center / cover;
+  }
+}
+
+/* ------------------------------------- */
+/* ---------- Desktop styles ----------- */
+/* ------------------------------------- */
+
+@media (min-width: 80rem) {
+  .home_bg {
+    background: url("../../../public/images/home/background-home-desktop.jpg")
+      no-repeat center / cover;
+  }
+
+  .destination_bg {
+    background: url("../../../public/images/destination/background-destination-desktop.jpg")
+      no-repeat center / cover;
+  }
+
+  .crew_bg {
+    background: url("../../../public/images/crew/background-crew-desktop.jpg")
+      no-repeat center / cover;
+  }
+
+  .technology_bg {
+    background: url("../../../public/images/technology/background-technology-desktop.jpg")
+      no-repeat center / cover;
+  }
+}
