@@ -3,6 +3,9 @@
   display: grid;
   grid-template-rows: max-content 1fr;
   color: hsl(var(--clr-white));
+  background-image:
+    url("../../../public/images/home/background-home-desktop.jpg"),
+    url("../../../public/images/destination/background-destination-desktop.jpg");
 }
 
 .home_bg {
