@@ -5,7 +5,7 @@ import { CrewDashboard } from "../../pages/Crew";
 import styles from "./CrewDetails.module.css";
 
 function CrewDetails({ crewData }: { crewData: CrewDashboard[] }) {
-  const { tabContent, tabBtn: tabDots } = useTab(crewData, styles.activeTab);
+  const { tabContent, tabBtn: tabDots } = useTab(crewData);
 
   return (
     <Wrapper className={styles.tab_cnt}>

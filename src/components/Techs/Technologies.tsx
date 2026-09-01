@@ -6,7 +6,7 @@ import useTab from "../../Hooks/TabsHook";
 import styles from "./Technologies.module.css";
 
 function Technologies({ techData }: { techData: TechsDashboard[] }) {
-  const { tabContent, tabBtn } = useTab(techData, styles.activeTab, true);
+  const { tabContent, tabBtn } = useTab(techData, true);
 
   return (
     <Wrapper className={styles.tab_cnt}>

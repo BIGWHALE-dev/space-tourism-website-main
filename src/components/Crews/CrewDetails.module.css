@@ -49,10 +49,15 @@
     border-radius: 50%;
     margin-inline: 0 0.5rem;
     background-color: hsla(var(--clr-white), 0.2);
-  }
 
-  .activeTab {
-    background-color: hsl(var(--clr-white));
+    &:hover,
+    &:focus-visible {
+      background-color: hsla(var(--clr-white), 0.5);
+    }
+
+    &[aria-selected="true"] {
+      background-color: hsl(var(--clr-white));
+    }
   }
 }
 

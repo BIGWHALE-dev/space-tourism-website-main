@@ -48,7 +48,8 @@
   transition: box-shadow 0.4s ease;
 }
 
-.hero_btn:hover {
+.hero_btn:hover,
+.hero_btn:focus-visible {
   box-shadow: 0 0 0 50px hsla(var(--clr-white), 0.1);
 }
 
@@ -87,7 +88,8 @@
     font-size: var(--gutter-32);
   }
 
-  .hero_btn:hover {
+  .hero_btn:hover,
+  .hero_btn:focus-visible {
     box-shadow: 0 0 0 88px hsla(var(--clr-white), 0.1);
   }
 }

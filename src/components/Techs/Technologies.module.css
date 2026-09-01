@@ -30,16 +30,21 @@
     width: var(--gutter-40);
     height: var(--gutter-40);
     border-radius: 50%;
-    border: 1px solid hsla(var(--clr-accent-2), 0.5);
+    border: 1px solid hsla(var(--clr-white), 0.25);
     background-color: hsl(var(--clr-dark));
     color: hsl(var(--clr-white));
     font-family: var(--ff-secondary);
     font-size: var(--gutter-18);
-  }
 
-  .activeTab {
-    background-color: hsl(var(--clr-white));
-    color: hsl(var(--clr-dark));
+    &:hover,
+    &:focus-visible {
+      border: 1px solid hsl(var(--clr-white));
+    }
+
+    &[aria-selected="true"] {
+      background-color: hsl(var(--clr-white));
+      color: hsl(var(--clr-dark));
+    }
   }
 }
 
@@ -81,8 +86,8 @@
     max-width: 32rem;
 
     button {
-      width: 3.5rem;
-      height: 3.5rem;
+      width: var(--gutter-56);
+      height: var(--gutter-56);
       font-size: var(--gutter-24);
     }
   }
