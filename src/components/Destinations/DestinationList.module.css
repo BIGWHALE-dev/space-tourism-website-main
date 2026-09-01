@@ -11,9 +11,11 @@
     transition: border 0.4s ease;
   }
 
-  a:hover {
+  a:hover,
+  a:focus-visible {
     border-bottom: 3px solid hsla(var(--clr-white), 0.5);
     color: hsl(var(--clr-white));
+    outline: none;
   }
 }
 
@@ -31,11 +33,4 @@ a.active {
     font-size: var(--gutter-16);
     letter-spacing: 2px;
   }
-}
-
-/* ------------------------------------- */
-/* ---------- Desktop styles ----------- */
-/* ------------------------------------- */
-
-@media (min-width: 80rem) {
 }

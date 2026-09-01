@@ -39,6 +39,7 @@
     &:hover,
     &:focus-visible {
       border: 1px solid hsl(var(--clr-white));
+      outline: none;
     }
 
     &[aria-selected="true"] {

@@ -45,6 +45,7 @@
   a:hover,
   a:focus-visible {
     border-right: 3px solid hsla(var(--clr-white), 0.5);
+    outline: none;
   }
 
   .active,

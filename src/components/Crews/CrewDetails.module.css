@@ -53,6 +53,7 @@
     &:hover,
     &:focus-visible {
       background-color: hsla(var(--clr-white), 0.5);
+      outline: none;
     }
 
     &[aria-selected="true"] {
