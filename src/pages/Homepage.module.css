@@ -49,7 +49,7 @@
 }
 
 .hero_btn:hover,
-.hero_btn:focus-visible {
+.hero_btn:focus {
   box-shadow: 0 0 0 50px hsla(var(--clr-white), 0.1);
 }
 
@@ -89,7 +89,7 @@
   }
 
   .hero_btn:hover,
-  .hero_btn:focus-visible {
+  .hero_btn:focus {
     box-shadow: 0 0 0 88px hsla(var(--clr-white), 0.1);
   }
 }
