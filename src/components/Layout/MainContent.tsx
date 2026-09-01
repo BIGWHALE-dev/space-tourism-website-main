@@ -1,8 +1,8 @@
 import { FC, ReactNode } from "react";
 import { useLocation } from "react-router-dom";
 
-import Header from "./Header";
 import "./MainContent.css";
+import Header from "./Header";
 
 const Container: FC<{ children: ReactNode }> = ({ children }) => {
   const { pathname } = useLocation();
